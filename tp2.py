@@ -98,7 +98,7 @@ class CommandeFidele(Commande, Fidelite):
     def valider(self):
         self.afficher()
         self.ajouter_points(self.client, self.calculer_total())
-        print("✅ Commande clôturée.")
+        print("Commande clôturée.")
 
 # PARTIE 6 : INTERFACE UTILISATEUR INTERACTIVE (MAIN)
 
@@ -132,5 +132,6 @@ if __name__ == "__main__":
         cmd.ajouter_boisson(menu_boisson())
         if input("\nAjouter une autre boisson ? (o/n) : ").lower() != 'o':
             break
+
 
     cmd.valider()
